@@ -4,10 +4,6 @@ A Generative AI-powered chatbot that allows users to chat with any YouTube video
 
 Users can paste a YouTube video URL, and the app fetches the transcript, processes it, creates a vector store, and enables question-answering through an interactive Streamlit chat interface.
 
-## Demo
-
-Add your demo video or screenshots here.
-
 ## Features
 
 - Paste a YouTube video URL and extract the video ID
